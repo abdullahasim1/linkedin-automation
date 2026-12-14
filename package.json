@@ -1,0 +1,14 @@
+{
+  "name": "linkedin-command-center",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack LinkedIn Management Dashboard powered by 11 LinkedIn Agent Skills, multi-provider AI runner, and official LinkedIn OAuth 2.0 publishing.",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev": "node scripts/dev.mjs",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start"
+  }
+}

@@ -1,0 +1,140 @@
+# LinkedIn Profile - Abdullah Bin Asim (FULL, copied from LinkedIn 7 Dec 2026)
+# Source: linkedin.com/in/abdullahasim1, read signed-in on Abdullah's laptop. Nothing on LinkedIn was changed.
+# This file is the complete input for the li-profile audit - every section is present.
+
+## 1. TOP CARD
+Name: Abdullah Bin Asim (verified badge)
+Pronouns: He/Him
+Headline: Generative AI Developer | n8n Developer & AI Automation Expert | AWS Certified Generative AI Developer – Professional | Claude Certified Architect
+Location: Lahore District, Punjab, Pakistan
+Current company shown: ExpertsCloud + 1 more
+Education shown: Government College University, Faisalabad
+Followers: 1,754 followers, 500+ connections (Activity section header shows 2,022 followers - LinkedIn displays both numbers)
+Profile photo: Yes, circular photo with green #OPENTOWORK frame
+Banner: Yes, custom dark banner. Text on it: "Abdullah Bin Asim" (script), "Generative AI Engineer | AI Cloud Engineer", a small line partly hidden behind the photo ("... with modern web technologies ... meaningful business problems."), three certification badge graphics (AWS Certified Generative AI Developer Professional - Early Adopter, one of first 5,000 worldwide; AWS Certified AI Practitioner; Claude Certified Architect Foundations), script text "Build Deploy Innovate Impact", right-hand list: AI Solutions, Cloud Architecture, Full-Stack Development, Serverless Applications, Real-World Impact. Bottom logos: Tailwind CSS, Node.js, AdonisJS, AWS, PostgreSQL, Serverless. No contact line or CTA is written on the banner.
+Creator hashtags: none shown
+Profile language: English
+Open to work: Yes, visible to all LinkedIn members. Job titles: Automation Engineer, Full Stack Engineer, Generative AI Developer, AI Automation Engineer, AI Cloud Engineer, AI Engineer, Generative AI Engineer. Locations: Pakistan, Punjab (Pakistan), United States. Start: Immediately, actively applying. Types: Full-time, Contract, Remote.
+Analytics (owner only, latest seen): 47 profile views, 9 post impressions (past 7 days), 14 search appearances
+
+## 2. ABOUT (complete exact text)
+I'm a Generative AI Developer and AI Cloud Engineer who helps businesses unlock real value from AI and cloud technologies.
+Over the last 3+ years, I've worked across cloud architecture, full-stack development, and AI automation, building systems that don't just look impressive — they solve real business problems.
+What I Do:
+• Generative AI & Agentic Systems: RAG pipelines, AI chatbots, multi-agent workflows, voice AI (Vapi, ElevenLabs, LiveKit), and LLM-powered apps using LangChain, LlamaIndex, OpenAI, Claude, and Amazon Bedrock.
+• AI Automation with n8n & Make: From automated lead generation to AI-driven content pipelines, email/CRM sync, and WhatsApp/Telegram bots — I design automation systems that reduce manual work and scale operations.
+• Cloud Architecture & Serverless: Designing and deploying serverless apps on AWS Lambda, API Gateway, DynamoDB, and S3, with event-driven architectures and CI/CD pipelines.
+• Full-Stack Development: Building modern web apps with React, Next.js, Node.js, AdonisJS, and TypeScript — combined with clean UI/UX and production-ready code.
+Certifications:
+• AWS Certified Generative AI Developer – Professional (Early Adopter)
+• AWS Certified AI Practitioner
+• Claude Certified Architect – Foundations
+• OpenAI Technical Certification, ChatGPT Solutions Architect, ChatGPT Deployment, OpenAI Consultative Partner
+Why Work With Me:
+I combine deep technical expertise with a business-first mindset. I don't just deliver code — I deliver solutions that create measurable impact: automating workflows, improving customer experience, and unlocking new revenue opportunities.
+If you're looking to build AI-powered products, automate your business, or move your infrastructure to the cloud — let's connect.
+Contact: see the Contact section, or my portfolio — abdullah-asim-dev.vercel.app
+
+## 3. ACTIVITY
+20 posts/reposts in total on the All activity page, oldest 9 months ago. Recent own posts are mostly certification announcements (OpenAI Technical Accredited, ChatGPT Deployment, ChatGPT Solutions Architect, Claude Certified Architect, AWS GenAI Professional - that one got 51 reactions and 10 comments, his best), one Claude Code framework post ("The biggest mistake in Claude Code? Rushing to build before structuring..." - 4 reactions, 1 comment), one SAP on AWS course post, one Claude API video post, one SOFTEC 2026 / Noor FYP post (14 reactions). The rest are reposts (Saif Ur Rahman, ExpertsCloud, others). Posting is irregular, roughly a few posts per month, mostly announcements, no regular teaching/opinion series yet.
+
+## 4. FEATURED (6 items)
+1. Link - Portfolio - Abdullah Bin Asim - abdullah-asim-dev.vercel.app - "My full portfolio: projects, 27 certifications, services and experience as a Generative AI Developer"
+2. Link - DevRox - AI & Automation Agency - devrox-sigma.vercel.app - "DevRox, the AI, automation & software agency I founded: AI agents, chatbots, voice agents and workflow automation."
+3. Link - Four AI - Voice & Image Generation Platform - four-ai-dev.vercel.app - "A live AI studio I built: text-to-speech, voice changer and image generation."
+4. Link - Noor - Quran, Prayer & AI Tafsir - noor-web-nu.vercel.app - "A Quran and prayer web app I built, with AI tafsir, prayer times and offline support."
+5. Post - AWS Certified Generative AI Professional announcement post (51 reactions, 10 comments) - full text is the certification announcement thanking ExpertsCloud, Nadir Hussain, Stephane Maarek, Frank Kane and Jon Bonso.
+6. Post - Claude Certified Architect - Foundations announcement post (16 reactions, 4 comments) - full text is the certification announcement about AI architecture, context engineering, multi-agent workflows and tool orchestration, thanking Nadir Hussain, colleagues, ExpertsCloud, CEO Waqas Ajaz and CTO Hassan Siddique.
+
+## 5. EXPERIENCE (6 roles, as displayed on LinkedIn)
+1. Founder - DevRox - Full-time - Apr 2025 - Present (9 mos) - Lahore District, Punjab, Pakistan - On-site
+Description: "As the Founder of DevRox, I lead a digital agency focused on AI automation, cloud solutions, and full-stack development. We help businesses automate workflows, integrate AI agents, and build scalable digital products. From AI chatbots and voice agents to serverless cloud architecture and n8n/Make automations, DevRox delivers solutions that save time, reduce costs, and create real impact. DevRox is where innovation meets execution - turning ideas into intelligent systems that work for businesses around the clock."
+Skills on this role: Generative AI, n8n, +8 more
+
+2. AI Cloud Engineer - ExpertsCloud - Full-time - Mar 2025 - Present (10 mos) - Lahore, Punjab, Pakistan - Hybrid
+Description: "As an AI Cloud Engineer at ExpertsCloud, I design, build, and deploy AI-powered cloud solutions that help businesses automate workflows and scale efficiently. My work focuses on combining Generative AI with serverless cloud architecture to create intelligent, production-ready systems. I build RAG pipelines, AI chatbots, voice agents, and multi-agent workflows using tools like LangChain, LlamaIndex, OpenAI, Claude, and Amazon Bedrock. I also design automation systems with n8n and Make, integrating AI into CRMs, WhatsApp, Telegram, and email workflows. On the cloud side, I architect serverless applications on AWS using Lambda, API Gateway, DynamoDB, and S3 - with event-driven designs and CI/CD pipelines for reliable deployments. My goal is simple: turn cutting-edge AI and cloud technology into practical solutions that save time, reduce costs, and create measurable business impact."
+
+3. AI Cloud Engineer - GenClouds - Full-time - Dec 2024 - Mar 2025 (4 mos) - Lahore, Punjab, Pakistan - On-site
+Description: NONE - no description shown on this role.
+Skills on this role: Amazon Web Services (AWS), Cloud Applications, Next.js, AdonisJs
+
+4. Cloud Engineer Intern - Gen Clouds - Internship - Sep 2024 - Dec 2024 (4 mos) - Lahore, Punjab, Pakistan - On-site
+Description: "As a Cloud Engineer Intern at GenClouds, I worked on designing and deploying scalable cloud infrastructure on AWS. I assisted in building and managing cloud-based applications, optimizing performance, and implementing best practices for security and cost efficiency. I also gained hands-on experience with containerization, automation tools, and cloud monitoring solutions, enhancing my understanding of modern cloud engineering. This internship strengthened my technical skills and deepened my knowledge of cloud architecture, preparing me for advanced roles in AI and cloud engineering. Full-Stack Development"
+
+5. Full Stack Engineer - (NO company name displayed on LinkedIn for this entry) - Full-time - May 2021 - Mar 2023 (1 yr 11 mos) - Lahore, Punjab, Pakistan
+Description: "Built and maintained responsive web applications using JavaScript, React.js, and Node.js. Contributed to both front-end and back-end development, ensuring seamless user experiences and efficient data handling. Collaborated with cross-functional teams to deliver high-quality software solutions on time."
+
+6. Computer Operator - (NO company name displayed; grouped with role 5 under one heading totalling 3 yrs 1 mo) - Full-time - May 2020 - Apr 2021 (1 yr) - Lahore, Punjab, Pakistan
+Description: "Operated and maintained computer systems, ensuring smooth daily operations and data accuracy. Managed data entry, record-keeping, and basic troubleshooting to support organizational workflows."
+
+## 6. EDUCATION
+Government College University, Faisalabad - Bachelors of Computer Science - Oct 2024 - Jun 2028 (dates as displayed on LinkedIn). No description shown.
+NOTE: these displayed dates do not match Abdullah's CV (BSCS 2021-2025, graduated 2025) - flagged to Abdullah as a likely profile error to fix.
+
+## 7. LICENSES & CERTIFICATIONS (12 entries, each has a "Show credential" link, no credential ID text displayed)
+1. AWS Certified AI Practitioner - Amazon Web Services (AWS) - Issued Dec 2025
+2. AWS Certified Generative AI Developer - Professional (Early Adopter) - AWS - Issued Mar 2026
+3. Kiro Technical Accredited - AWS - Issued Nov 2025
+4. AWS Partner: Technical Accredited - AWS - Issued Nov 2025
+5. AWS Partner: Sales Accreditation (Business) - AWS - Issued Oct 2025
+6. OpenAI Technical Accredited - OpenAI - Issued Dec 2025
+7. ChatGPT Solutions Architect - OpenAI - Issued Nov 2025
+8. ChatGPT Deployment - OpenAI - Issued Nov 2025
+9. OpenAI Consultative Partner - OpenAI - Issued Nov 2025
+10. Claude Certified Architect - Foundations - Anthropic - Issued Sep 2025 (date as displayed)
+11. AWS Certified Generative AI Developer - Professional - AWS - Issued Mar 2026
+12. Introduction to agent skills - Anthropic - No issue date shown
+
+## 8. SKILLS (45 total)
+Top 3 shown first / pinned: Generative AI, n8n, AI Agent Development
+Full list: Generative AI, n8n, AI Agent Development, Serverless Computing, Amazon Bedrock, Workflow Automation, Artificial Intelligence Development, REST APIs, React Native, Python, TypeScript, Voice AI, AI Chatbots, RAG, LLM, Make.com, GoHighLevel, Prompt Engineering, English, Computer Science, User Experience Design (UED), Presentations, Express.js, Scalable Web Applications, Team Collaboration, Text-to-Image Generation, Tailwind CSS, Clean Coding, Order Tracking, Automation, AI Agents, AdonisJs, Cloud Applications, Amazon Web Services (AWS), Next.js, Artificial Intelligence (AI), React.js, JavaScript, Node.js, Full-Stack Development, Web Development, WordPress Design, Databases, MySQL, WordPress
+
+## 9. RECOMMENDATIONS
+Received: 1
+From Saif Ur Rahman - AI & Agentic Systems Engineer | MCP Server, AI Automation & Agents Expert - November 21, 2025 - worked with Abdullah on the same team:
+"I had the pleasure of working with Abdullah at ExpertsCloud, where he played a key role in building a strong foundation in AI and cloud technologies. His work spanned across AI Cloud Engineering, Generative AI, n8n automations, cloud architecture, and full-stack development, showing a rare combination of technical depth and practical problem-solving. What stands out most about Abdullah is his disciplined approach to learning, his ability to turn complex ideas into working systems, and his strong sense of ownership in everything he takes on. His consistency, curiosity, and commitment to continuous growth make him a valuable asset to any team, and I have no doubt he will continue to make a meaningful impact in the tech industry."
+Given: 0
+Pending: 1 recommendation request sent to Saif Ur Rahman (not yet answered with a second one)
+
+## 10. CONTACT INFO & SERVICES
+Contact: Profile linkedin.com/in/abdullahasim1, Email abdullah.asim.pro@gmail.com, Website abdullah-asim-dev.vercel.app, Address Lahore District, Punjab, Pakistan. (Phone and birthday are on file in the Contact dialog; birthday shown there does not match Abdullah's real date of birth - flagged to him.)
+Services page (8 services as shown on the profile):
+1. Cloud Architecture - secure, cost-efficient AWS architectures with Lambda, API Gateway, DynamoDB, S3, event-driven patterns.
+2. AI Chatbot Development - context-aware chatbots with RAG pipelines and LLM orchestration (LangChain, OpenAI, Claude, Bedrock).
+3. AI Consulting - strategic AI guidance, opportunity identification, implementation roadmaps, production-ready systems.
+4. AI Agent Development - autonomous agents, multi-agent workflows, intelligent automation (LangChain, LlamaIndex, Bedrock).
+5. Full-Stack Development - React, Next.js, Node.js, AdonisJS, TypeScript web apps.
+6. n8n Workflow Automation - lead generation, CRM integration, content pipelines, WhatsApp/Telegram bots.
+7. Business Process Automation - AI-driven automation that removes manual work and repetitive tasks.
+8. Voice AI Solutions - voice agents and call automation with Vapi, ElevenLabs, LiveKit.
+
+## 11. PROJECTS (5)
+1. Noor - Quran, Prayer & AI Tafsir - Nov 2025 - Present - Associated with GCUF - AI Tafsir, AI Chat and smart verse recommendations; Next.js, TypeScript, Tailwind, PostgreSQL, Prisma, PWA. Live: noor-web-nu.vercel.app
+2. DevRox - AI & Automation Agency - Apr 2025 - Present - AI agents & chatbots, workflow automation, cloud & serverless, full-stack development. devrox-sigma.vercel.app
+3. Four AI - Voice & Image Generation Platform - Sep 2025 - Present - text-to-speech, voice changer, image generation. four-ai-dev.vercel.app
+4. AI Social Media Automation - Jul 2025 - Present - AI captions, scheduling, multi-platform posting, analytics; n8n + OpenAI. Profile claims: reduced content creation time by 80%.
+5. GoHighLevel Automations - lead capture & nurturing, SMS/email sequences, booking automation, pipelines. Profile claims: improved lead response time by 70%.
+
+## 12. COURSES (2)
+1. AWS Certified AI Practitioner - Associated with ExpertsCloud
+2. AWS Certified Generative AI Developer - Professional (AIP:C01) - Associated with ExpertsCloud
+
+## 13. INTERESTS (summary)
+Top Voices followed (6): Suniel Shetty, Bill Gates, Jensen Huang, Clem Onojeghuo, Anupam Mittal, Aman Gupta. Companies followed: 60 (including DevRox, AWS student builder groups, GDG groups). Groups (6): Python Developers Community, React Developers, JavaScript, Fiverr Gig Promotion USA & UK, SEO Expert, Freelancer Wordpress Developer. Newsletters: 19. Schools: GCUF (following).
+No Honors & awards, Publications, Languages, Volunteering, or Test scores sections exist on the profile.
+Connected apps shown: Adobe Express, Wispr Flow, GitHub Copilot, Replit Agent.
+
+## NOTES FOR THE AUDIT (things the file now proves)
+- Every one of the 12 rubric sections is present in this file - score all 12, do not mark anything NOT SCORED.
+- GenClouds AI Cloud Engineer role (Dec 2024 - Mar 2025) has NO description - that is a real gap on the live profile.
+- Full Stack Engineer and Computer Operator roles show NO company name on LinkedIn.
+- Education dates as displayed (Oct 2024 - Jun 2028) conflict with the CV (2021-2025) - flag it, do not silently fix the file.
+- Experience dates as displayed (ExpertsCloud from Mar 2025, DevRox Founder from Apr 2025) are what LinkedIn shows; use them as displayed.
+- Featured item 1 says "27 certifications" while the Certifications section lists 12 - flag the mismatch.
+
+## CORRECTIONS AFTER LIVE EDITS (7 Dec 2026, verified in LinkedIn edit forms)
+- Education was ALREADY correct on the live profile: Nov 2021 - Dec 2025. The "Oct 2024 - Jun 2028" in section 6 above was an extraction misread.
+- Contact birthday was ALREADY correct: February 20. The "June 16" noted in section 10 was an extraction misread.
+- GenClouds AI Cloud Engineer role shows Oct 2025 - Dec 2025 on the live profile (not Dec 2024 - Mar 2025 as in section 5).
+- The edit pass found only 5 experience roles on the live profile and no separate Cloud Engineer Intern role; section 5 item 4 may be an extraction error - treat with caution.
+- APPLIED LIVE 7 Dec 2026: new headline, new About, new DevRox/ExpertsCloud descriptions, GenClouds description added, Featured trimmed to 3 (Portfolio/DevRox/AWS post) with fixed portfolio text, Open to Work set to Recruiters only, 6 filler skills deleted, daily.dev publication added. Both AWS GenAI Pro cert entries kept (Early Adopter is separate, per Abdullah).

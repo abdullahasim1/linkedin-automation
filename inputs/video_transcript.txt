@@ -1,0 +1,7 @@
+Hello, I'm Abdullah Bin Asim, a Generative AI Engineer. I am an AI Cloud Engineer at Experts Cloud with AWS Generative AI Professional and Claude Certified Architect credentials. I build modern, scalable and AI-powered web applications using React, Next.js, Node.js and AWS, turning ideas into real, impactful digital products.
+
+I'm an AI Cloud Engineer and Full-Stack Developer at Experts Cloud, specializing in Generative AI, AWS cloud and business automation. I build production AI systems end to end, Bedrock-powered apps, RAG architectures and serverless backends on Lambda, S3, DynamoDB and API Gateway.
+
+Alongside that, I build intelligent automations with n8n, Make.com and GoHighLevel that cut manual work and operating cost, and I run DevRox, my AI and automation agency for client projects. With 25+ projects shipped, from secret-management platforms to AI hiring automation, I turn complex requirements into scalable, secure, production-ready products.
+
+I write on daily.dev. My article, The 4-File System That Makes Claude Code 10x Smarter, is my system for making AI coding assistants dramatically more effective. I build AI agents, n8n and Make.com workflow automation, GoHighLevel CRM and full-stack web apps, from first wireframe to production deployment.
